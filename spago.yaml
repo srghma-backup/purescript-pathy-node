@@ -1,0 +1,47 @@
+package:
+  name: pathy-node
+  publish:
+    license: MIT
+    version: 1.0.0
+    location:
+      githubOwner: srghma
+      githubRepo: purescript-pathy-node
+  dependencies:
+    - aff
+    - datetime
+    - effect
+    - either
+    - exceptions
+    - foldable-traversable
+    - maybe
+    - node-buffer
+    - node-os
+    - node-path
+    - node-process
+    - node-streams
+    - optparse
+    - prelude
+    - strings
+    - transformers
+    - typelevel-prelude
+    - pathy
+    - node-fs
+  test:
+    main: Test.Main
+    dependencies:
+      - aff
+      - arrays
+      - assert
+      - console
+      - spec
+      - spec-discovery
+      - spec-node
+
+workspace:
+  packageSet:
+    registry: 60.5.1
+  extraPackages:
+    node-fs:
+      path: /home/srghma/projects/purescript-node-fs
+    pathy:
+      path: /home/srghma/projects/purescript-pathy
